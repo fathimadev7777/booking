@@ -12,6 +12,7 @@ public class IRCTC_FirstClass
 	public String status()
 	{
 		System.out.println("Fisrt Classs");
+		System.out.println("Second Class");
 		return"done";
 	}
 
